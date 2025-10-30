@@ -1,3 +1,5 @@
 print("test")
 print("hello world")
 print("Esteghlal")
+print("Go team!")
+print("Champions League")
